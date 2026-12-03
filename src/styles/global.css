@@ -747,6 +747,14 @@ footer {
     justify-content: center;
   }
 
+  /* #gallery is a flex column and .container has auto side margins, so without an
+     explicit width it shrinks to fit its content. The gallery's content is
+     percentage-width images, whose size Firefox and Chrome resolve differently,
+     which can collapse the grid in Firefox. */
+  #gallery .container {
+    width: 100%;
+  }
+
   /* Let the showreel player use the full section width — remove container capping */
   #showreels .container {
     max-width: none;

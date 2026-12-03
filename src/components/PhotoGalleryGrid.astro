@@ -76,7 +76,7 @@ const galleryPhotos = sortedImages
 
   .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     grid-template-rows: repeat(2, 1fr);
     gap: var(--spacing-md);
     padding: var(--spacing-sm);
